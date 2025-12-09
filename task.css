@@ -1,0 +1,250 @@
+*{
+    box-sizing: border-box;
+    padding:0;
+    margin: 0;
+    font-family:poppins,sans-serif ;
+    text-decoration: none;
+
+}
+body{
+    overflow-x:hidden;
+}
+.hero-header{
+    width: 100%;
+    height: 100%;
+    min-height:100vh;
+    background: #222;
+
+}
+.wrapper{
+    width: 1280px;
+    max-width: 95%;
+    margin: 0 auto;
+    padding: 0 20px;
+
+}
+header{
+    padding: 40px 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+
+}
+.logo{
+    display: inline-flex;
+    justify-content: center;
+    align-items:center ;
+}
+.logo i{
+    height: 45px;
+    width: 45px;
+    background-color:rgba(6, 118, 209, 0.849) ;
+    border-radius: 50%;
+    color: #fff;
+    font-weight: 700;
+    font-size: 1.5rem;
+    padding: 10px;
+    margin-right: 5px;
+    cursor: pointer;
+    text-align: center;
+}
+.logo .logo-text{
+    font-size: 24px;
+    font-weight: 500;
+    color: #fff;
+
+}
+.togglebtn{
+    width: 35px;
+    height: 35px;
+    position: absolute;
+    top: 45px;
+    right:3%;
+    z-index: 5;
+    cursor:pointer;
+ 
+}
+.togglebtn span{
+    display:block;
+    background-color:rgb(71, 71, 245);
+    margin:5px 0%;
+    width: 100%;
+    height: 3px;
+    transition: 0.3s;
+    transition-property: transform,opacity;
+
+}
+.navlink{
+    list-style-type: none;
+
+}
+.navlink li{
+    display: inline-block;
+    
+}
+.navlink li a{
+    color: antiquewhite;
+    margin-right: 2.5rem;
+}
+.container{
+    display:flex;
+    justify-content:space-around;
+    align-items: center;
+    padding-top: 4px;
+}
+.container .hero-pic{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 15px solid #444;
+    box-shadow: 5px 7px 25px rgb(0,0,0,5);
+
+
+}
+.hero-pic img{
+    height: 100%;
+    width:100%;
+    transition: 0.5s;
+}
+.hero-pic img:hover{
+    transform: scale(1.1) rotate(3deg);
+
+}
+.hero-text{
+    max-width: 500px;
+    display:flex;
+    flex-direction: column;
+}
+.hero-text h5{
+    color: white;
+    font-size:14px;
+    
+
+}
+.hero-text span{
+    color: rgb(65, 66, 173);
+    font-size:16px;
+
+
+}
+.hero-text h1{
+    color: rgb(65, 66, 173);
+    font-size:3rem;
+
+
+}
+.hero-text p{
+    color:white;
+
+}
+.btn-group{
+    margin:45px 0;
+}
+.btn-group .btn{
+    border-color: rgb(124, 124, 250);
+    color: white;
+    background-color: #333333b4;
+    padding:12px 25px;
+    margin:10px 0;
+    margin-left:10px ;
+    border-radius:30px;
+    border:2px solid rgb(67, 100, 245);
+    box-shadow: 0 12px 10px -8px #525151f5 ;  
+}
+.btn-group .btn:hover{
+   background-color: rgba(34, 34, 248, 0.24);
+    transform: scale(1.1);
+}
+.btn-group .btn-active{
+    border-color: rgb(76, 76, 252);
+    color: white;
+    background-color: #333333b4;
+    padding:12px 25px;
+    margin:10px 0;
+    margin-right:10px ;
+    border-radius:30px;
+    border:2px solid rgb(67, 100, 245);
+    box-shadow: 0 12px 10px -8px #525151f5 ;  
+}.btn-group .btn-active:hover{
+     background-color: rgba(34, 34, 248, 0.24);
+    transform: scale(1.1);
+}
+.hero-text .social i{
+    color: rgb(247, 246, 246);
+    font-size: 10px;
+    margin-right:10px;
+    transition: 0.5s;
+}
+.hero-text .social i:hover{
+   
+    color: rgb(188, 188, 247);
+    transform:scale(2) rotate(360deg);
+
+}
+/* Responsive navbar*/
+@media(max-width:930px){
+    .togglebtn{
+        display:initial;
+
+    }
+    .click{
+        top:45px;
+
+    } .click span{
+        position: absolute;
+        margin-top: 12px;
+    }
+    .click span:first-child{
+        transform: rotate(-40deg);
+    }
+    .click span:nth-child(2)
+    {
+        opacity: 0;
+        margin:0;
+
+    }
+    .click span:last-child{
+        transform:rotate(45deg);
+        top:0;
+    }
+    .navlink{
+        position: absolute;
+        top: 110px;
+        right: 100%;
+        width:60%;
+        bottom:0;
+        height:100vh;
+        background-color:#222;
+        z-index:3;
+        box-shadow: 5px 13px 30px rgb(0,0,0,1);
+        transition:0.5px;
+        padding: 25px 0px;
+
+    }
+    .navlink li{
+        display: block;
+    }
+    .navlink li a {
+        display: block;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+    .navlink.open{
+        right:0;
+    }
+
+
+   }
+   @media(max-width:760px){
+    .container{
+        flex-direction:column;
+        padding-top: 2rem;
+
+        .hero-text{
+            padding: 40px 0px;
+        }
+    }
+   }

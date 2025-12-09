@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nayyar Web Developer</title>
+    <link rel="stylesheet" href="task.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="hero-header">
+        <div class="wrapper">
+            <header>
+                <div class="logo">
+                    <i class="fa transparent fa-n"></i>
+                    <div class="logo-text">Nayyar Faizan</div>
+
+                </div>
+                <div class="togglebtn">
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <nav>
+                    <ul class="navlink">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Portfolio</a></li>
+                        <li><a href="#">Resume</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </nav>
+            </header>
+            <div class="container">
+                <div class="hero-pic">
+                    <img src="img/nj1.png" alt="profile pic">
+                </div>
+                <div class="hero-text">
+                    <h5>
+                        Hi I'm <span class="input">Frontend Developer</span></h5>
+                    <h1>Nayyar Faizan</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores eum numquam magnam aut a.
+                        Cupiditate ullam aperiam voluptate ipsum maxime.</p>
+                    <div class="btn-group">
+                        <a href="#" class="btn-active">Download Cv</a>
+                        <a href="#" class="btn">Contact Me</a>
+                    </div>
+                    <div class="social">
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="https://www.linkedin.com/in/nayyar-faizan-797105313/"><i
+                                class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="https://github.com/Nayyarnj1"><i class="fa-brands fa-github "></i></a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.10/typed.js"></script>
+    <script>
+        var togglebtn = document.querySelector(".togglebtn");
+        var nav = document.querySelector(".navlink");
+        var links = document.querySelectorAll(".navlink li"); // select all links
+
+        // Toggle menu on click
+        togglebtn.addEventListener("click", function () {
+            this.classList.toggle("click"); // hamburger animation
+            nav.classList.toggle("open");   // slide menu
+        });
+
+        // Close menu when any link is clicked
+        /*links.forEach(function(link){
+                link.addEventListener("click", function(){
+                    nav.classList.remove("open");
+                    togglebtn.classList.remove("click");
+                });
+            });*/
+
+        var typed = new Typed(".input", {
+            strings: ["Frontend Developer", "JS Expert", "Python Expert", "Prompt Engineer"],
+            typeSpeed: 70,
+            backSpeed: 80,
+            loop: true
+        });
+    </script>
+
+
+</body>
+
+</html>
